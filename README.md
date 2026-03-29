@@ -1,4 +1,3 @@
-"# Drone-Product" 
 # DJI Mavic 4 Pro — Product Page
 
 A responsive product landing page for the DJI Mavic 4 Pro drone, built with pure HTML and CSS — no frameworks, no JavaScript.
