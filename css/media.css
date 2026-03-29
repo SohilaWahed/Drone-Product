@@ -1,0 +1,132 @@
+@media screen and (max-width:1024px) {
+
+    .container {
+        width: 90%;
+    }
+
+    /* Navbar */
+
+    nav .logo {
+        width: 100%;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    /* Home Section */
+
+    .home {
+        height: auto
+    }
+
+    .home .all {
+        position: static;
+        top: 0;
+        transform: translateY(0);
+    }
+
+    .home .image,
+    .home .content {
+        float: none;
+        width: 100%;
+    }
+
+    .home .image {
+        margin-top: 100px;
+    }
+
+    .home .content {
+        margin-top: 50px;
+    }
+
+    /* Tiltles sections */
+
+    .compare .title h2,
+    .ratAndRev .title h2,
+    .related .title h2 {
+        font-size: 36px;
+        margin-bottom: 16px;
+
+    }
+
+    /* Compare Section  */
+
+    .compare .table {
+        overflow-x: auto;
+    }
+
+    .compare table td,
+    .compare table th {
+        white-space: nowrap;
+        padding-inline: 20px;
+    }
+
+    .compare .winner {
+        width: 80%;
+    }
+
+    /* Rating and Reviews Section */
+
+    .ratAndRev .rating {
+        width: 100%;
+        float: none;
+        position: static;
+        top: 0;
+    }
+
+    .ratAndRev .reviews {
+        margin-top: 50px;
+        width: 100%;
+        float: none;
+    }
+
+    /* Related Products Setction  */
+
+    .related .cards .product {
+        float: none;
+        width: 100%;
+        margin-bottom: 32px;
+    }
+
+    .related .cards .product .image img {
+        object-fit: cover;
+        height: 192px;
+
+    }
+
+    /* Footer Section */
+
+    footer .contact {
+        float: none;
+        width: 100%;
+    }
+
+    footer .links {
+        width: 100%;
+        float: none;
+    }
+
+    footer .links div {
+        width: 100%;
+        float: none;
+        margin-top: 16px;
+    }
+
+    footer .links div:first-child {
+        padding-inline-start: 0;
+    }
+
+    footer .copy p {
+        float: none;
+        position: static;
+        top: 0;
+        transform: translateY(0);
+    }
+
+    footer .copy .payment {
+        margin-top: 16px;
+        float: none;
+        text-align: center;
+    }
+}
